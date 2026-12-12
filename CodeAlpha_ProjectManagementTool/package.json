@@ -1,0 +1,23 @@
+{
+  "name": "projectsphere",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ProjectSphere - CodeAlpha Full Stack Development Internship (Task 3: Project Management Tool)",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "postinstall": "npm --prefix backend install && npm --prefix frontend install",
+    "install:all": "npm install",
+    "dev": "concurrently -n server,client -c blue,magenta \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:server": "npm --prefix backend run dev",
+    "dev:client": "npm --prefix frontend run dev",
+    "seed": "npm --prefix backend run seed",
+    "seed:force": "npm --prefix backend run seed -- --force",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}

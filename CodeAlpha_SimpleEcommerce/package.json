@@ -1,0 +1,23 @@
+{
+  "name": "shopsphere",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShopSphere - CodeAlpha Full Stack Development Internship (Task 1: Simple E-commerce Store)",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "postinstall": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n server,client -c blue,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test:api": "npm --prefix server run test:api",
+    "create-admin": "npm --prefix server run create-admin"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
